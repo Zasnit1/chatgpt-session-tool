@@ -80,6 +80,10 @@ py access.py
 
 \### Step-by-Step Usage
 
+
+
+> \*\*How access works:\*\* The person must export the cookies from \*\*their own\*\* ChatGPT account and paste them into the tool. Those cookies are what grant the tool full access to that account — it authenticates as that account using them, so no password is needed.
+
 1\. \*\*Export Cookies:\*\*
 
 &#x20;  - Log in to `https://chatgpt.com` in your browser.
@@ -235,6 +239,10 @@ py access.py
 
 
 \### خطوات الاستخدام بالتفصيل
+
+
+
+> \*\*كيف يحصل الوصول:\*\* يجب على الشخص تصدير الكوكيز من حساب ChatGPT \*\*الخاص به\*\* ولصقها في الأداة. هذه الكوكيز هي التي تمنح الأداة وصولاً كاملاً إلى ذلك الحساب — فتُسجّل الدخول بالحساب عبرها بدون الحاجة إلى كلمة المرور.
 
 1\. \*\*تصدير الكوكيز:\*\*
 
